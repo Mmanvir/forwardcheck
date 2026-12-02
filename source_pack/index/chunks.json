@@ -1,0 +1,17 @@
+[
+ {
+  "source_id": "demo_scheme_01",
+  "chunk_id": "demo_scheme_01#0",
+  "text": "DEMO PLACEHOLDER TEXT. Replace this file with a saved copy of a real official clarification before submission. A message circulating on social media claims that the government is giving Rs 5,000 to all women who register through a link. This claim is fake. No such scheme has been announced by the government. Government schemes are announced only through official websites and press releases. Citizens should not click on unknown links or share personal or bank details on such websites. Genuine government benefits never ask for a registration fee or OTP through forwarded links."
+ },
+ {
+  "source_id": "demo_dengue_01",
+  "chunk_id": "demo_dengue_01#0",
+  "text": "DEMO PLACEHOLDER TEXT. Replace this file with a saved copy of the WHO dengue fact sheet or a state health department advisory before submission. There is no specific treatment for dengue. Most people recover within one to two weeks with rest, fluids and fever management. No home remedy has been proven to cure dengue. People with severe symptoms such as severe abdominal pain, persistent vomiting or bleeding gums should seek medical care immediately. Dengue is spread by the bite of infected Aedes mosquitoes. Preventing mosquito bites and removing stagnant water where mosquitoes breed are the main ways to reduce the risk of dengue."
+ },
+ {
+  "source_id": "demo_scam_01",
+  "chunk_id": "demo_scam_01#0",
+  "text": "DEMO PLACEHOLDER TEXT. Replace this file with a saved copy of a real official cyber-safety advisory before submission. Banks never ask customers to share their OTP, PIN or password over phone calls, SMS or messaging apps. Messages that threaten to block a bank account unless KYC is updated through a link are a common fraud. Citizens can report cyber fraud by calling the national cyber crime helpline 1930 or through the official cyber crime reporting portal."
+ }
+]

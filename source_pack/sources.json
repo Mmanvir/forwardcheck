@@ -1,0 +1,5 @@
+[
+  {"id": "demo_scheme_01", "title": "DEMO PLACEHOLDER - Clarification on fake 'Rs 5,000 for all women' registration links", "publisher": "DEMO (replace with saved PIB Fact Check post)", "pub_date": "2026-01-01", "reference": "REPLACE with the real PIB Fact Check URL / post ID", "file": "demo_scheme_01.txt", "licence": "Demo text written by the team; replace with public government content"},
+  {"id": "demo_dengue_01", "title": "DEMO PLACEHOLDER - Dengue: treatment and prevention advisory", "publisher": "DEMO (replace with saved WHO dengue fact sheet)", "pub_date": "2026-01-01", "reference": "REPLACE with the real WHO fact sheet URL and date accessed", "file": "demo_dengue_01.txt", "licence": "Demo text written by the team; replace with WHO public content"},
+  {"id": "demo_scam_01", "title": "DEMO PLACEHOLDER - Advisory on OTP and KYC scam messages", "publisher": "DEMO (replace with saved official cyber-safety advisory)", "pub_date": "2026-01-01", "reference": "REPLACE with the real advisory URL", "file": "demo_scam_01.txt", "licence": "Demo text written by the team; replace with public government content"}
+]
